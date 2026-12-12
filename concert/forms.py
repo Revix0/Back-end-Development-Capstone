@@ -33,7 +33,7 @@ class LoginForm(AuthenticationForm):
         fields = ["username", "password"]
 
 
-class SignUpForm(AuthenticationForm):
+class SignUpForm(UserCreationForm):
     username = forms.CharField(
         max_length=100,
         required=True,
@@ -44,21 +44,29 @@ class SignUpForm(AuthenticationForm):
             }
         ),
     )
-    password = forms.CharField(
-        max_length=50,
+
+    password1 = forms.CharField(
+        label="Password",
         required=True,
         widget=forms.PasswordInput(
             attrs={
                 "placeholder": "Password",
                 "class": "form-control",
-                "data-toggle": "password",
-                "id": "password",
-                "name": "password",
-                "minlength": "3"
+            }
+        ),
+    )
+
+    password2 = forms.CharField(
+        label="Confirm Password",
+        required=True,
+        widget=forms.PasswordInput(
+            attrs={
+                "placeholder": "Confirm Password",
+                "class": "form-control",
             }
         ),
     )
 
     class Meta:
         model = User
-        fields = ["username", "password"]
+        fields = ["username", "password1", "password2"]
