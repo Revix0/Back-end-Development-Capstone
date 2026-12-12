@@ -1,0 +1,13 @@
+$ ibmcloud ce project current
+Getting the current project context...
+OK
+
+Name:       Code Engine - sn-labs-urahadlatif  
+ID:         1ce85b51-8ad4-424c-b1e0-318d31bbe2ff  
+Subdomain:  2ia1nnzedh4h  
+Domain:     us-south.codeengine.appdomain.cloud  
+Region:     us-south  
+
+Kubernetes Config:    
+Context:               2ia1nnzedh4h  
+Environment Variable:  export KUBECONFIG="/home/theia/.bluemix/plugins/code-engine/Code Engine - sn-labs-urahadlatif-1ce85b51-8ad4-424c-b1e0-318d31bbe2ff.yaml"  

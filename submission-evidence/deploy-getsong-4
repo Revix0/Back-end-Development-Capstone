@@ -1,0 +1,2 @@
+$ oc expose service/songs
+route.route.openshift.io/songs exposed

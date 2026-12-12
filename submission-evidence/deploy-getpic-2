@@ -1,0 +1,21 @@
+$ ibmcloud ce app create --name pictures-revix0 --build-source https://github.com/Revix0/Back-End-Development-Pictures --build-strategy dockerfile --image us.icr.io/${SN_ICR_NAMESPACE}/pictures-revix0:latest --registry-secret icr-secret --port 3000
+Creating application 'pictures-revix0'...
+Waiting for new application revision...
+Submitting build run 'pictures-revix0-run-261212-111454612'...
+For troubleshooting information visit: https://cloud.ibm.com/docs/codeengine?topic=codeengine-troubleshoot-build.
+Run 'ibmcloud ce buildrun get -n pictures-revix0-run-261212-111454612' to check the build run status.
+Run 'ibmcloud ce buildrun logs -f -n pictures-revix0-run-261212-111454612' to follow the logs of the build run.
+Creating image 'us.icr.io/sn-labs-urahadlatif/pictures-revix0:latest'...
+Waiting for build run to complete...
+Build run status: 'pending'
+Build run status: 'running'
+Build run completed successfully.
+Run 'ibmcloud ce buildrun get -n pictures-revix0-run-261212-111454612' to check the build run status.
+Waiting for application 'pictures-revix0' to become ready.
+Configuration 'pictures-revix0' is waiting for a Revision to become ready.
+Ingress has not yet been reconciled.
+Waiting for load balancer to be ready.
+Run 'ibmcloud ce application get -n pictures-revix0' to check the application status.
+OK
+
+https://pictures-revix0.2ia1nnzedh4h.us-south.codeengine.appdomain.cloud

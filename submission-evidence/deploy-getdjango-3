@@ -1,0 +1,2 @@
+$ kubectl apply -f deployment-task25.yaml
+deployment.apps/djangoserver-capstone created

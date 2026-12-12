@@ -1,0 +1,172 @@
+$ curl -i http://127.0.0.1:8080/song
+HTTP/1.1 200 OK
+Server: Werkzeug/3.1.9 Python/3.10.12
+Date: Sat, 12 Dec 2026 15:57:02 GMT
+Content-Type: application/json
+Content-Length: 7882
+Connection: close
+
+{
+  "songs": [
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b508"
+      },
+      "id": 1,
+      "lyrics": "Morbi non lectus. Aliquam sit amet diam in magna bibendum imperdiet. Nullam orci pede, venenatis non, sodales sed, tincidunt eu, felis.",
+      "title": "duis faucibus accumsan odio curabitur convallis"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b509"
+      },
+      "id": 2,
+      "lyrics": "Suspendisse potenti. In eleifend quam a odio. In hac habitasse platea dictumst.\n\nMaecenas ut massa quis augue luctus tincidunt. Nulla mollis molestie lorem. Quisque ut erat.",
+      "title": "dictumst etiam faucibus cursus urna ut"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b50a"
+      },
+      "id": 3,
+      "lyrics": "Integer tincidunt ante vel ipsum. Praesent blandit lacinia erat. Vestibulum sed magna at nunc commodo placerat.\n\nPraesent blandit. Nam nulla. Integer pede justo, lacinia eget, tincidunt eget, tempus vel, pede.",
+      "title": "in faucibus orci luctus et ultrices"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b50b"
+      },
+      "id": 4,
+      "lyrics": "Aliquam quis turpis eget elit sodales scelerisque. Mauris sit amet eros. Suspendisse accumsan tortor quis turpis.\n\nSed ante. Vivamus tortor. Duis mattis egestas metus.",
+      "title": "nulla quisque arcu libero rutrum ac"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b50c"
+      },
+      "id": 5,
+      "lyrics": "Duis consequat dui nec nisi volutpat eleifend. Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.\n\nMauris enim leo, rhoncus sed, vestibulum sit amet, cursus id, turpis. Integer aliquet, massa id lobortis convallis, tortor risus dapibus augue, vel accumsan tellus nisi eu orci. Mauris lacinia sapien quis libero.\n\nNullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.",
+      "title": "luctus rutrum nulla tellus in sagittis dui vel nisl"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b50d"
+      },
+      "id": 6,
+      "lyrics": "Quisque porta volutpat erat. Quisque erat eros, viverra eget, congue eget, semper rutrum, nulla. Nunc purus.\n\nPhasellus in felis. Donec semper sapien a libero. Nam dui.",
+      "title": "diam id ornare imperdiet sapien urna pretium nisl ut volutpat"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b50e"
+      },
+      "id": 7,
+      "lyrics": "Morbi non lectus. Aliquam sit amet diam in magna bibendum imperdiet. Nullam orci pede, venenatis non, sodales sed, tincidunt eu, felis.\n\nFusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.",
+      "title": "molestie sed justo pellentesque viverra pede ac"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b50f"
+      },
+      "id": 8,
+      "lyrics": "Nam ultrices, libero non mattis pulvinar, nulla pede ullamcorper augue, a suscipit nulla elit ac nulla. Sed vel enim sit amet nunc viverra dapibus. Nulla suscipit ligula in lacus.",
+      "title": "adipiscing lorem vitae mattis nibh ligula nec sem duis aliquam"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b510"
+      },
+      "id": 9,
+      "lyrics": "Phasellus in felis. Donec semper sapien a libero. Nam dui.",
+      "title": "ut rhoncus aliquet pulvinar sed nisl nunc rhoncus dui"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b511"
+      },
+      "id": 10,
+      "lyrics": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin risus. Praesent lectus.\n\nVestibulum quam sapien, varius ut, blandit non, interdum in, ante. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Duis faucibus accumsan odio. Curabitur convallis.\n\nDuis consequat dui nec nisi volutpat eleifend. Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.",
+      "title": "lacinia nisi venenatis tristique fusce"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b512"
+      },
+      "id": 11,
+      "lyrics": "In hac habitasse platea dictumst. Etiam faucibus cursus urna. Ut tellus.\n\nNulla ut erat id mauris vulputate elementum. Nullam varius. Nulla facilisi.\n\nCras non velit nec nisi vulputate nonummy. Maecenas tincidunt lacus at velit. Vivamus vel nulla eget eros elementum pellentesque.",
+      "title": "velit eu est congue elementum in"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b513"
+      },
+      "id": 12,
+      "lyrics": "Proin leo odio, porttitor id, consequat in, consequat ut, nulla. Sed accumsan felis. Ut at dolor quis odio consequat varius.\n\nInteger ac leo. Pellentesque ultrices mattis odio. Donec vitae nisi.",
+      "title": "vestibulum vestibulum ante ipsum primis in faucibus orci luctus"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b514"
+      },
+      "id": 13,
+      "lyrics": "Morbi porttitor lorem id ligula. Suspendisse ornare consequat lectus. In est risus, auctor sed, tristique in, tempus sit amet, sem.\n\nFusce consequat. Nulla nisl. Nunc nisl.\n\nDuis bibendum, felis sed interdum venenatis, turpis enim blandit mi, in porttitor pede justo eu massa. Donec dapibus. Duis at velit eu est congue elementum.",
+      "title": "duis at velit eu est congue elementum in hac habitasse"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b515"
+      },
+      "id": 14,
+      "lyrics": "Phasellus sit amet erat. Nulla tempus. Vivamus in felis eu sapien cursus vestibulum.\n\nProin eu mi. Nulla ac enim. In tempor, turpis nec euismod scelerisque, quam turpis adipiscing lorem, vitae mattis nibh ligula nec sem.\n\nDuis aliquam convallis nunc. Proin at turpis a pede posuere nonummy. Integer non velit.",
+      "title": "justo in blandit ultrices enim"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b516"
+      },
+      "id": 15,
+      "lyrics": "Suspendisse potenti. In eleifend quam a odio. In hac habitasse platea dictumst.\n\nMaecenas ut massa quis augue luctus tincidunt. Nulla mollis molestie lorem. Quisque ut erat.\n\nCurabitur gravida nisi at nibh. In hac habitasse platea dictumst. Aliquam augue quam, sollicitudin vitae, consectetuer eget, rutrum at, lorem.",
+      "title": "eget tempus vel pede morbi porttitor lorem"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b517"
+      },
+      "id": 16,
+      "lyrics": "Sed sagittis. Nam congue, risus semper porta volutpat, quam pede lobortis ligula, sit amet eleifend pede libero quis orci. Nullam molestie nibh in lectus.",
+      "title": "interdum mauris non ligula pellentesque"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b518"
+      },
+      "id": 17,
+      "lyrics": "Aliquam quis turpis eget elit sodales scelerisque. Mauris sit amet eros. Suspendisse accumsan tortor quis turpis.",
+      "title": "at velit vivamus vel nulla eget eros elementum pellentesque"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b519"
+      },
+      "id": 18,
+      "lyrics": "Vestibulum ac est lacinia nisi venenatis tristique. Fusce congue, diam id ornare imperdiet, sapien urna pretium nisl, ut volutpat sapien arcu sed augue. Aliquam erat volutpat.",
+      "title": "dapibus dolor vel est donec odio"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b51a"
+      },
+      "id": 19,
+      "lyrics": "Aliquam quis turpis eget elit sodales scelerisque. Mauris sit amet eros. Suspendisse accumsan tortor quis turpis.",
+      "title": "eget eros elementum pellentesque quisque porta"
+    },
+    {
+      "_id": {
+        "$oid": "6b1d6eb3f2744c983944b51b"
+      },
+      "id": 20,
+      "lyrics": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin risus. Praesent lectus.",
+      "title": "vitae consectetuer eget rutrum at lorem integer tincidunt"
+    }
+  ]
+}

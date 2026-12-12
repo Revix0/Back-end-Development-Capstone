@@ -1,0 +1,7 @@
+$ curl -i -X DELETE http://127.0.0.1:8080/song/9999
+HTTP/1.1 204 NO CONTENT
+Server: Werkzeug/3.1.9 Python/3.10.12
+Date: Sat, 12 Dec 2026 15:59:19 GMT
+Content-Type: text/html; charset=utf-8
+Connection: close
+
